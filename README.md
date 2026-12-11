@@ -6,6 +6,10 @@
 
 Convierte las salidas de un **cuaderno Jupyter ejecutado** en la **sección de Resultados** de un artículo. Cada frase queda enlazada con los hallazgos que la respaldan, así que se puede comprobar no solo que una cifra existe, sino que pertenece al resultado del que habla. Aplicación de un solo fichero, sin servidor.
 
+## Novedades de la versión 3.1
+
+- **Exportación JSON** (botón «JSON» junto a Word y .md) con el formato `narrativia.resultados/1`: hallazgos con sus valores, cada frase con los hallazgos que cita y el estado de cada cifra (respaldada, dudosa o sin respaldo), tablas, figuras, el resumen de la auditoría y el texto en Markdown. RefinIA lo lee para comprobar que el artículo final conserva las cifras.
+
 ## Novedades de la versión 3.0
 
 - **Interfaz en español, inglés y portugués**, con selector. El texto del manuscrito tiene su propio idioma (español, inglés, valenciano/catalán o portugués), con sus etiquetas de tabla y figura.
