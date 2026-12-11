@@ -2080,7 +2080,7 @@ function resultadosJson() {
     hallazgos: S.hallazgos.map(h => ({id: h.id, salida: h.salida, principal: !!h.principal, descripcion: h.descripcion || '', grupos: h.grupos || '', estadistico: h.estadistico || '', valor: h.valor || '', gl: h.gl || '', p: h.p || '', ic: h.ic || '', efecto: h.efecto || '', n: h.n || '', ajustado: h.ajustado || '', valores: (h.valores || []).map(String), soporte: h.soporte || '', problema: probTxt(h, false)})),
     frases: frasesJ,
     tablas: (R.tablas || []).map(y => { const a = artDe(y.id); return {numero: y.numero, titulo: y.titulo || '', nota: y.nota || '', salida: y.id, filas: a ? filasDe(a) : []}; }),
-    figuras: (R.figuras || []).map(y => ({numero: y.numero, leyenda: y.leyenda || '', salida: y.id})),
+    figuras: (R.figuras || []).map(y => { const a = artDe(y.id); return {numero: y.numero, leyenda: y.leyenda || '', salida: y.id, png: a && a.png ? a.png : ''}; }),
     auditoria: {cifras: S.audit.tot, respaldadas: S.audit.ok, dudosas: S.audit.dud, sin_respaldo: S.audit.sin, avisos: S.issues.length},
     texto_md: manuscritoMd()
   };

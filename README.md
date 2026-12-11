@@ -8,7 +8,7 @@ Convierte las salidas de un **cuaderno Jupyter ejecutado** en la **sección de R
 
 ## Novedades de la versión 3.1
 
-- **Exportación JSON** (botón «JSON» junto a Word y .md) con el formato `narrativia.resultados/1`: hallazgos con sus valores, cada frase con los hallazgos que cita y el estado de cada cifra (respaldada, dudosa o sin respaldo), tablas, figuras, el resumen de la auditoría y el texto en Markdown. Manuscriptor lo importa (Resultados y registro de cifras) y RefinIA lo usa para comprobar que el artículo final conserva las cifras.
+- **Exportación JSON** (botón «JSON» junto a Word y .md) con el formato `narrativia.resultados/1`: hallazgos con sus valores, cada frase con los hallazgos que cita y el estado de cada cifra (respaldada, dudosa o sin respaldo), tablas, figuras (con la imagen en PNG), el resumen de la auditoría y el texto en Markdown. Manuscriptor lo importa (Resultados y registro de cifras) y RefinIA lo usa para comprobar que el artículo final conserva las cifras.
 
 ## Novedades de la versión 3.0
 
